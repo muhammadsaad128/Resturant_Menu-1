@@ -1,0 +1,56 @@
+h1{
+    text-align: center;
+    font-weight: bolder;
+    font-size: 50px;
+    background-color:white;
+    
+}
+body{
+    background-image: url(food\ 1.jpg);
+    background-size: cover;
+    
+}
+p{
+    font-size: 30px;
+    color:yellowgreen;
+}
+.s1{
+    height: 300px;
+    width: 250px;
+    background-color: aqua;
+    font-size: 20px;
+    border: 1px solid black;
+    margin:30px;
+}
+
+.s2{
+    height: 300px;
+    width: 250px;
+    background-color:chartreuse;
+    font-size: 20px;
+    border: 1px solid black;
+    margin:30px;
+
+}
+
+.s3{
+     height: 300px;
+    width: 250px;
+    background-color:darkorange;
+    font-size: 20px;
+    border: 1px solid black;
+    margin:30px;
+
+}
+.main{
+    display: flex;
+    margin-left: 400px;
+  justify-content: space-evenly;
+  margin-right: 400px;
+}
+.last{
+    text-align: center;
+}
+.para{
+    color:darkgreen;
+}
